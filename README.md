@@ -1,7 +1,10 @@
 # Rubik's Cube Solver — two-phase search, tuned for short solutions
 
-A from-scratch solver for the make.fun "Build the best Rubik's Cube solver,
-29 November 2026" bounty. It reads `/input/<id>/cube.txt` for `i001`..`i010`
+[![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/c/rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/rsronihasan5/rubiks-cube-solver-2026/rank.svg)](https://make.fun/c/rubiks-cube-solver-01-run-20261129)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/rsronihasan5/rubiks-cube-solver-2026/reward.svg)](https://make.fun/c/rubiks-cube-solver-01-run-20261129)
+
+A from-scratch solver for the [make.fun "Build the best Rubik's Cube solver, 29 November 2026" bounty](https://make.fun/c/rubiks-cube-solver-01-run-20261129). It reads `/input/<id>/cube.txt` for `i001`..`i010`
 (54-letter Kociemba facelet strings) and writes `/output/<id>/solution.txt`
 for each, in the half-turn metric.
 
